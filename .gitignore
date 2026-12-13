@@ -1,0 +1,12 @@
+.godot/
+*.tmp
+*.log
+*.zip
+*.exe
+*.pck
+*.avi
+*.mp4
+*.pem
+.env
+.env.*
+export_credentials.cfg

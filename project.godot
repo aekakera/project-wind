@@ -1,0 +1,70 @@
+; Godot 4 project. Open this file in the Project Manager.
+config_version=5
+
+[application]
+config/name="Project Wind"
+config/version="3.0"
+config/icon="res://assets/sapsan.svg"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+boot_splash/show_image=true
+boot_splash/bg_color=Color(0.031373, 0.105882, 0.160784, 1)
+boot_splash/image="res://assets/flightplate.png"
+boot_splash/minimum_display_time=0
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+anti_aliasing/quality/msaa_3d=2
+textures/default_filters/anisotropic_filtering_level=3
+environment/defaults/default_clear_color=Color(0.65, 0.81, 0.86, 1)
+lights_and_shadows/directional_shadow/size=4096
+
+[shader_globals]
+world_gust={
+"type": "vec3",
+"value": Vector3(3.1, 0.4, -0.83)
+}
+wind_travel={
+"type": "vec2",
+"value": Vector2(0, 0)
+}
+world_storm={
+"type": "float",
+"value": 0.0
+}
+world_night={
+"type": "float",
+"value": 0.0
+}
+world_dusk={
+"type": "float",
+"value": 0.0
+}
+world_quality={
+"type": "float",
+"value": 1.0
+}
+world_sun_dir={
+"type": "vec3",
+"value": Vector3(-0.56, 0.64, -0.52)
+}
+world_underwater={
+"type": "float",
+"value": 0.0
+}
+world_bird_pos={
+"type": "vec3",
+"value": Vector3(0, -100, 0)
+}
+world_bird_dir={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}

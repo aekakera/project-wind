@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="night" x2="0.35" y2="1">
+      <stop stop-color="#214861"/><stop offset="1" stop-color="#081B2A"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0.17" y2="1">
+      <stop stop-color="#FFF1C7"/><stop offset="1" stop-color="#E9A653"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="250" height="250" rx="56" fill="url(#night)"/>
+  <path d="M37 124A93 93 0 0 1 199 59M219 128A93 93 0 0 1 57 193" fill="none" stroke="#80C8CE" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="210" cy="74" r="5" fill="#FFCF74"/>
+  <path d="M25 168Q67 130 106 124Q85 79 48 55Q110 69 143 111L160 101Q174 91 188 104L194 115L181 113L168 121Q131 150 113 206Q105 180 117 151Q85 143 25 168Z" fill="url(#light)"/>
+  <path d="M105 124Q109 131 129 135L77 162L87 147L68 148Z" fill="#ADDFDF"/>
+  <path d="M85 78Q127 98 144 121Q116 111 85 78Z" fill="#C77C39"/>
+  <path d="M120 189Q119 155 150 132Q132 155 120 189Z" fill="#C9863E"/>
+  <circle cx="176" cy="104" r="3.3" fill="#172C34"/>
+  <path d="M75 162L46 184M88 163L66 180" fill="none" stroke="#78C7CE" stroke-width="4" stroke-linecap="round"/>
+</svg>
